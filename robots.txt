@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fanxiaa.github.io/shipinwangzh/sitemap.xml
